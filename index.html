@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+<style>
+    body{
+        background-color: rgb(194, 228, 228);
+        }
+</style>
+</head>
+<body>
+
+    <center>
+        <br>
+    <h2 style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; background-color: rgb(255, 255, 255);"> Student Grade Average Calculator</h2>
+<br>
+    <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Score 1:</p>
+    <input id="score1" type="text">
+<br><br>
+    <p style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">Score 2:</p>
+    <input id="score2" type="text">
+<br><br>
+    <button py-click="compute_average">COMPUTE</button>
+<br>    
+    <p>Average:<span id="average"></span></p>
+    <p>Passed?<span id= "result"></span></p>
+
+    <script type="py" src="main.py"></script>
+</center>
+
+</body>
+</html>
